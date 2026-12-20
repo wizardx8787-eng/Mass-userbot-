@@ -85,7 +85,7 @@ Neeche se option choose karein: 👇
         elif callback.data == "back_to_start":
             await start_command(client, callback.message)
     
-    @app.on_message(filters.text & ~filters.command)
+    @app.on_message(filters.text & ~filters.regex(r"^/"))
     async def handle_text_input(client: Client, message: Message):
         """Handle text input during login flow"""
         
