@@ -4,3 +4,4 @@ cryptg
 pillow
 aiohttp
 flask
+gunicorn
