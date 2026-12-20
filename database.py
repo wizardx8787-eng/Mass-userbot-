@@ -2,8 +2,8 @@ import sqlite3
 from datetime import datetime
 from typing import List, Optional
 
-class UserBotDB:
-    def __init__(self, db_path='userbot.db'):
+class Database:
+    def __init__(self, db_path='Database'):
         self.db_path = db_path
         self.init_db()
     
