@@ -1,4 +1,6 @@
 telethon
+python-dotenv
+cryptg
+pillow
 aiohttp
 flask
-gunicorn
