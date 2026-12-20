@@ -50,7 +50,7 @@ Neeche se option choose karein: 👇
             await callback.message.edit_text(
                 "📝 **String Session Login**\n\n"
                 "Apna Pyrogram string session bhejein:\n"
-                "Example: `1BVtsOAM..."`,
+                "Example: `1BVtsOAM...`",
                 reply_markup=InlineKeyboardMarkup([
                     [InlineKeyboardButton("❌ Cancel", callback_data="cancel")]
                 ])
