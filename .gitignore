@@ -1,0 +1,12 @@
+# Session files
+*.session
+*.session-journal
+
+# Database
+*.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
